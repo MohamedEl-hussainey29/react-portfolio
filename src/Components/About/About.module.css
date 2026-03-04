@@ -1,0 +1,51 @@
+.txt{
+    margin-bottom: 1.5em;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #000000b3;
+}
+
+.services {
+    margin-bottom: 80px;
+    position: relative;
+    box-shadow: 0 0 56px -8px #0000002b;
+    border-bottom: 2px solid #2c98f0;
+    padding: 1.5em;
+}
+
+.color1{
+    border-bottom: 2px solid #2c98f0;
+}
+.color2{
+    border-bottom: 2px solid #ec5453;
+}
+.color3{
+    border-bottom: 2px solid #f9bf3f;
+    
+}
+.color4{
+    border-bottom: 2px solid #a84cb8;
+}
+
+.services h3{
+    font-size: 16px;
+    margin: 20px 0 30px;
+}
+
+.services span i{
+    font-size: 30px;
+}
+
+.services .icon1 i{
+    color: #2c98f0;
+}
+.services .icon2 i{
+    color: #ec5453;
+}
+.services .icon3 i{
+    color: #f9bf3f;
+}
+.services .icon4 i{
+    color: #a84cb8;
+}

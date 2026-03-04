@@ -1,0 +1,87 @@
+/* COMMON STYLES */
+.page-content{
+    width: 72% !important;
+    margin: 0 auto;
+}
+
+.playfair-font{
+    font-family: Playfair Display, Georgia, serif
+}
+.quicksand-font{
+    font-family: Quicksand, Arial, sans-serif;
+}
+
+.title{
+    margin-bottom: 15px;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #999;
+    font-weight: 500;
+    letter-spacing: 5px;
+    font-family: Quicksand, Arial, sans-serif;
+}
+
+.heading{
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    font-family: Playfair Display, Georgia, serif
+}
+/* ************************************************** */
+/* GENERAL STYLES */
+.sidebar-fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 16.666667%;
+  z-index: 100;
+}
+
+/* ************************************************* */
+/* SIDEBAR */
+/* ************************************************************************* */
+/* HOME */
+/*  */
+/* ************************************************************ */
+/* ABOUT */
+/* ************************************************ */
+/* SKILLS */
+
+.progress {
+    height: 5px !important;
+    overflow: visible !important; 
+    position: relative;
+    background-color: #f0f0f0; 
+}
+
+.progress-bar {
+    overflow: visible !important;
+    position: relative;
+    border-radius: 10px;
+}
+
+
+/* ************************************************* */
+/* EXP */
+/* ************************************************** */
+/* WORK */
+
+#work .nav-tabs {
+    border-bottom: 0;
+}
+
+#work .nav-tabs .nav-link {
+    color: #000;
+    padding: 0;
+    padding-right: 1rem;
+}
+
+#work .nav-tabs .nav-link:focus{
+    color: #46a4da;
+    border: 0;
+}
+/* ************************************************* */
+/* NOT_FOUND */

@@ -1,0 +1,87 @@
+.cbp_tmtimeline {
+    margin-left: -20%;
+    padding: 0;
+    padding-bottom: 20px;
+    list-style: none;
+    position: relative
+}
+
+.cbp_tmtimeline:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: #eee;
+    left: 20%;
+    margin-left: -6px
+}
+
+.cbp_tmtimeline>li {
+    position: relative
+}
+
+.cbp_tmtimeline>li .cbp_tmtime span {
+    display: block;
+    text-align: right
+}
+
+.cbp_tmtimeline>li .cbp_tmlabel {
+    margin: 0 0 20px 23%;
+    background: #f2f3f7;
+    padding: 1.2em;
+    position: relative;
+    top: 20px;
+    left: 5px;
+}
+
+.cbp_tmtimeline>li .cbp_tmlabel:after {
+    right: 100%;
+    border: solid transparent;
+    content: " ";
+    height: 0;
+    width: 0;
+    position: absolute;
+    pointer-events: none;
+    border-right-color: #f0f1f3;
+    border-width: 15px;
+    top: 30px;
+}
+
+.cbp_tmlabel h2 {
+    margin: 0px;
+    padding: 0 0 10px 0;
+    line-height: 26px;
+    font-size: 20px;
+    font-weight: 500;
+}
+.cbp_tmlabel h2 a{
+    text-decoration: none;
+    color: #000;
+}
+.cbp_tmlabel h2 span{
+    font-size: 15px;
+    opacity: 0.4;
+}
+.cbp_tmlabel p{
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    font-weight: 300;
+}
+
+.cbp_tmtimeline>li .cbp_tmicon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.4em;
+    line-height: 40px;
+    position: absolute;
+    color: #fff;
+    background: #46a4da;
+    border-radius: 50%;
+    box-shadow: 0 0 0 5px #f5f5f6;
+    text-align: center;
+    left: 19.5%;
+    top: 15%;
+    z-index: 5;
+    margin: 0 0 0 -25px
+}

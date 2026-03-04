@@ -1,0 +1,60 @@
+.accImg{
+    width: 150px;
+    height: 150px;
+    background-image: url(../../assets/about-BgAkqdr2.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+}
+
+.accP , .list{
+    font-size: 11px;
+    color: rgba(0, 0, 0, 0.7);
+    word-spacing: 1.5px;
+}
+.accP .pLink{
+    color: #2c98f0;
+}
+.accP{
+    font-size: 12px;
+}
+
+.customNavLink {
+    text-transform: uppercase;
+    position: relative;
+    transition: color 0.3s ease;
+    display: inline-block !important;
+}
+
+.navItem{
+    letter-spacing: 1.5px;
+}
+
+.customNavLink.active {
+    color: #2c98f0 !important;
+}
+
+.customNavLink::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0.5px;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%);
+    background-color: #2c98f0;
+    transition: width 0.3s ease;
+}
+
+.customNavLink:hover::after{
+    width: 100%;
+}
+
+.customNavLink:global(.active) {
+    color: #2c98f0 !important;
+}
+
+#toggleBtn:focus{
+    border: 5px solid #676767 !important;
+    border-radius: 5px;
+}
